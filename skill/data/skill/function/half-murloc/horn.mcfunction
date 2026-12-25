@@ -1,4 +1,4 @@
-#萬獸之王 獸王號角 (以玩家身分, at @s): 自己的所有豬人回復1顆心(1條命)並傳送到身邊
+#萬獸之王 獸王號角 (以玩家身分, at @s): 自己的所有豬人傳送到身邊
 #冷卻用號角原本的7秒
 scoreboard players operation #hid charge_temp = @s id
 tag @e[type=piglin_brute,tag=horn_pig] remove horn_pig
