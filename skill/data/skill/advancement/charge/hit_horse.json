@@ -1,0 +1,16 @@
+{
+    "criteria": {
+        "hit": {
+            "trigger": "minecraft:player_hurt_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:horse",
+                    "nbt": "{Tags:[\"cav_horse\"]}"
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "skill:charge/on_hit_horse"
+    }
+}

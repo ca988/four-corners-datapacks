@@ -1,0 +1,26 @@
+{
+    "criteria": {
+        "hit": {
+            "trigger": "minecraft:player_hurt_entity",
+            "conditions": {
+                "damage": {
+                    "type": {
+                        "tags": [
+                            {
+                                "id": "skill:melee",
+                                "expected": true
+                            }
+                        ]
+                    }
+                },
+                "entity": {
+                    "type": "minecraft:villager",
+                    "nbt": "{Tags:[\"od_ph\"]}"
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "skill:oldday/ph_hit"
+    }
+}

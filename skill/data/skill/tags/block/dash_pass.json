@@ -1,0 +1,28 @@
+{
+    "values": [
+        "#minecraft:replaceable",
+        "#minecraft:flowers",
+        "#minecraft:saplings",
+        "#minecraft:buttons",
+        "#minecraft:wool_carpets",
+        "#minecraft:pressure_plates",
+        "minecraft:torch",
+        "minecraft:wall_torch",
+        "minecraft:soul_torch",
+        "minecraft:soul_wall_torch",
+        "minecraft:redstone_torch",
+        "minecraft:redstone_wall_torch",
+        "minecraft:lever",
+        "minecraft:ladder",
+        "minecraft:rail",
+        "minecraft:powered_rail",
+        "minecraft:detector_rail",
+        "minecraft:activator_rail",
+        "minecraft:redstone_wire",
+        "minecraft:tripwire",
+        "minecraft:sugar_cane",
+        "minecraft:sweet_berry_bush",
+        "minecraft:cobweb",
+        "minecraft:structure_void"
+    ]
+}

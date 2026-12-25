@@ -1,0 +1,2 @@
+execute if entity @e[type=item,nbt={Item:{id:"minecraft:nether_star",components:{"minecraft:custom_data":{tag:shot2,name:"手裏劍"}}}},distance=..5] positioned ~ ~1.6 ~ run function kit:props/shuriken/summon
+scoreboard players reset @s shuriken_drop

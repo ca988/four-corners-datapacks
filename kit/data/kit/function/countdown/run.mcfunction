@@ -1,0 +1,9 @@
+function kit:countdown/artilleryman
+function kit:countdown/ghoul
+function kit:countdown/half-murloc
+function kit:countdown/medium
+function kit:countdown/pharaoh
+function kit:countdown/cain
+function kit:countdown/54321
+function kit:countdown/suck
+function kit:countdown/tree

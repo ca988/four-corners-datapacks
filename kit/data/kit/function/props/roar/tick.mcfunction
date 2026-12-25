@@ -1,0 +1,1 @@
+execute as @a[scores={shot=1..}] at @s run function kit:props/roar/rightclick

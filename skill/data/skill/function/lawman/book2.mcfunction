@@ -1,0 +1,1 @@
+give @s minecraft:knowledge_book[recipes=["minecraft:magenta_stained_glass"],custom_model_data=2502,enchantment_glint_override=true,custom_name='[{"text":"懲戒","color":"gold"},{"text":"技能","color":"gray"}]',lore=['{"text":"右鍵使用","color":"gray"}','{"text":"射出一條射線(30格, 不穿牆)","color":"aqua"}','{"text":"命中敵人造成3顆心傷害","color":"aqua"}'],custom_data={name:"懲戒技能"}]

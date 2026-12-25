@@ -1,0 +1,1 @@
+execute as @e[tag=wolf] at @s run particle minecraft:sculk_soul ~ ~ ~ 0.5 0.5 0.5 0 1 force @a

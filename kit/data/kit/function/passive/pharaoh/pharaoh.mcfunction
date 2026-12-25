@@ -1,0 +1,1 @@
+execute as @e[tag=skeleton] at @s facing entity @p[distance=..15,tag=!GG] feet run effect give @s glowing 1 1 true

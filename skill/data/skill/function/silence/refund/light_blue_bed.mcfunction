@@ -1,0 +1,10 @@
+#還書: light_blue_bed
+recipe take @s light_blue_bed
+#盡量放回原本拿書的那隻手 (書被用掉後那隻手是空的), 都不是空的就直接給
+execute unless items entity @s weapon.mainhand * run tag @s add silence_main
+execute if entity @s[tag=!silence_main] unless items entity @s weapon.offhand * run tag @s add silence_off
+execute if entity @s[tag=silence_main] run item replace entity @s weapon.mainhand with minecraft:knowledge_book[recipes=["minecraft:light_blue_bed"],custom_model_data=2102,enchantment_glint_override=true,custom_name='[{"text":"聖域阿 授我考驗","color":"gold"},{"text":"技能","color":"gray"}]',lore=['{"text":"CD:15s (領域結束後才開始冷卻)"}','{"text":"右鍵使用","color":"gray"}','{"text":"以自身為中心開啟半徑4格的領域10秒 (跟著天使移動)","color":"aqua"}','{"text":"範圍內的自己和隊友獲得回復I, 敵人每秒受到1點傷害","color":"aqua"}','{"text":"天使每受到4點傷害, 領域時間延長5秒","color":"aqua"}','{"text":"被動[聖心]: 領域內每有1個隊友, 每秒大招充能+0.5","color":"yellow"}'],custom_data={name:"聖域阿授我考驗技能"}]
+execute if entity @s[tag=silence_off] run item replace entity @s weapon.offhand with minecraft:knowledge_book[recipes=["minecraft:light_blue_bed"],custom_model_data=2102,enchantment_glint_override=true,custom_name='[{"text":"聖域阿 授我考驗","color":"gold"},{"text":"技能","color":"gray"}]',lore=['{"text":"CD:15s (領域結束後才開始冷卻)"}','{"text":"右鍵使用","color":"gray"}','{"text":"以自身為中心開啟半徑4格的領域10秒 (跟著天使移動)","color":"aqua"}','{"text":"範圍內的自己和隊友獲得回復I, 敵人每秒受到1點傷害","color":"aqua"}','{"text":"天使每受到4點傷害, 領域時間延長5秒","color":"aqua"}','{"text":"被動[聖心]: 領域內每有1個隊友, 每秒大招充能+0.5","color":"yellow"}'],custom_data={name:"聖域阿授我考驗技能"}]
+execute if entity @s[tag=!silence_main,tag=!silence_off] run give @s minecraft:knowledge_book[recipes=["minecraft:light_blue_bed"],custom_model_data=2102,enchantment_glint_override=true,custom_name='[{"text":"聖域阿 授我考驗","color":"gold"},{"text":"技能","color":"gray"}]',lore=['{"text":"CD:15s (領域結束後才開始冷卻)"}','{"text":"右鍵使用","color":"gray"}','{"text":"以自身為中心開啟半徑4格的領域10秒 (跟著天使移動)","color":"aqua"}','{"text":"範圍內的自己和隊友獲得回復I, 敵人每秒受到1點傷害","color":"aqua"}','{"text":"天使每受到4點傷害, 領域時間延長5秒","color":"aqua"}','{"text":"被動[聖心]: 領域內每有1個隊友, 每秒大招充能+0.5","color":"yellow"}'],custom_data={name:"聖域阿授我考驗技能"}]
+tag @s remove silence_main
+tag @s remove silence_off

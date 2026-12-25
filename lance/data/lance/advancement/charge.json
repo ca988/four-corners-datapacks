@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "using": {
+            "trigger": "minecraft:using_item",
+            "conditions": {
+                "item": {
+                    "predicates": {
+                        "minecraft:custom_data": "{lance:1b}"
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "lance:charge"
+    }
+}

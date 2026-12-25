@@ -1,0 +1,1 @@
+give @s minecraft:knowledge_book[recipes=["minecraft:magenta_bed"],custom_model_data=2209,enchantment_glint_override=true,custom_name='[{"text":"《怒海狂雷》","color":"gold"},{"text":"技能","color":"gray"}]',lore=['{"text":"右鍵使用","color":"gray"}','{"text":"全場下雷雨20秒 (在雨中可以使用激流)","color":"aqua"}','{"text":"所有敵人緩速I 20秒","color":"aqua"}'],custom_data={name:"怒海狂雷大招"}]

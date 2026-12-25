@@ -1,0 +1,1 @@
+give @s minecraft:knowledge_book[recipes=["minecraft:pink_stained_glass"],custom_model_data=2503,enchantment_glint_override=true,custom_name='[{"text":"離席","color":"gold"},{"text":"技能","color":"gray"}]',lore=['{"text":"右鍵使用","color":"gray"}','{"text":"切換成觀察者模式5秒, 結束後留在飛到的位置","color":"aqua"}','{"text":"(結束時卡在方塊裡會回到原位)","color":"aqua"}'],custom_data={name:"離席技能"}]

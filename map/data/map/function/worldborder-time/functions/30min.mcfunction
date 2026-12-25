@@ -1,0 +1,1 @@
+tellraw @a {"text":"遊戲時間設置為30分鐘","color":"gold"}

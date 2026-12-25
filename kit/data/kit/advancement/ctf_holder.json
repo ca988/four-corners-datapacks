@@ -1,0 +1,16 @@
+{
+    "criteria": {
+        "kill": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:player",
+                    "nbt": "{Tags:[\"ctf_holder\"]}"
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "kit:ctf/adv_kill"
+    }
+}

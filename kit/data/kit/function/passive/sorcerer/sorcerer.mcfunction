@@ -1,0 +1,1 @@
+effect clear @a[tag=4] glowing

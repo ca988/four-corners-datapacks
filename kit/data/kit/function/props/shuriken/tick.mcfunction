@@ -1,0 +1,1 @@
+execute as @a[scores={shuriken_drop=1..}] at @s run function kit:props/shuriken/rightclick

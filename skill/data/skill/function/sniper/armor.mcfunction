@@ -1,0 +1,8 @@
+#狙擊手的防具 (8護甲值: 皮革胸甲3 + 鎖鏈頭盔2 + 皮革護腿2 + 皮革靴子1)
+item replace entity @s[team=R] armor.chest with minecraft:leather_chestplate[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},dyed_color={rgb:16711680,show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+item replace entity @s[team=G] armor.chest with minecraft:leather_chestplate[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},dyed_color={rgb:65280,show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+item replace entity @s[team=B] armor.chest with minecraft:leather_chestplate[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},dyed_color={rgb:49151,show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+item replace entity @s[team=Y] armor.chest with minecraft:leather_chestplate[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},dyed_color={rgb:16776960,show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+item replace entity @s armor.head with minecraft:chainmail_helmet[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+item replace entity @s armor.legs with minecraft:leather_leggings[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+item replace entity @s armor.feet with minecraft:leather_boots[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]

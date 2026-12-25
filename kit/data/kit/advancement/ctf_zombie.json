@@ -1,0 +1,16 @@
+{
+    "criteria": {
+        "kill": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:zombie",
+                    "nbt": "{Tags:[\"ctf_zombie\"]}"
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "kit:ctf/adv_kill"
+    }
+}

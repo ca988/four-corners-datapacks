@@ -1,0 +1,5 @@
+#(以玩家身分) 穿上不可破壞、脫不掉 (綁定詛咒) 的皮革裝
+$item replace entity @s armor.head with minecraft:leather_helmet[dyed_color={rgb:$(c),show_in_tooltip:false},unbreakable={show_in_tooltip:false},enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},enchantment_glint_override=false]
+$item replace entity @s armor.chest with minecraft:leather_chestplate[dyed_color={rgb:$(c),show_in_tooltip:false},unbreakable={show_in_tooltip:false},enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},enchantment_glint_override=false]
+$item replace entity @s armor.legs with minecraft:leather_leggings[dyed_color={rgb:$(c),show_in_tooltip:false},unbreakable={show_in_tooltip:false},enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},enchantment_glint_override=false]
+$item replace entity @s armor.feet with minecraft:leather_boots[dyed_color={rgb:$(c),show_in_tooltip:false},unbreakable={show_in_tooltip:false},enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},enchantment_glint_override=false]

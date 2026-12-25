@@ -1,0 +1,14 @@
+{
+    "function": "minecraft:set_name",
+    "entity": "this",
+    "target": "custom_name",
+    "name": [
+        {
+            "selector": "@s"
+        },
+        {
+            "text": "的幻影",
+            "color": "gray"
+        }
+    ]
+}

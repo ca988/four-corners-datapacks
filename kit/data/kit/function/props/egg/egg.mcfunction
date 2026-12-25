@@ -1,0 +1,2 @@
+execute as @a[scores={egg=1..}] at @s if entity @e[type=item,nbt={Item:{id:"minecraft:bat_spawn_egg",components:{"minecraft:custom_data":{name:"蝙蝠變身"}}}},distance=..5] run function kit:props/egg/egg1
+scoreboard players reset @a[scores={egg=1..}] egg

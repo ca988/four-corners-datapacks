@@ -1,0 +1,13 @@
+[
+    {
+        "function": "minecraft:enchant_randomly",
+        "options": "#skill:forge_armor",
+        "only_compatible": true
+    },
+    {
+        "function": "minecraft:toggle_tooltips",
+        "toggles": {
+            "minecraft:enchantments": true
+        }
+    }
+]

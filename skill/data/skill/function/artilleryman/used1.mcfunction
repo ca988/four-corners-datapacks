@@ -1,0 +1,8 @@
+#微微 跳跳糖
+recipe take @s light_blue_candle
+execute at @s run playsound entity.experience_orb.pickup block @s ~ ~ ~ 100
+scoreboard players add @s artilleryman_cd1 100
+particle minecraft:firework ~ ~ ~ 1 1 1 0.5 50 force @a
+#scoreboard players set @s usecrossbow1 0
+#give @s crossbow{tag:firework,Charged:1b,ChargedProjectiles:[{id:"minecraft:firework_rocket",Count:1b,tag:{Fireworks:{Flight:1b,Explosions:[{Type:1,Colors:[I;11743532,16744448,14602026,12801229],FadeColors:[I;11743532,4312372,14602026,16744448]},{Type:1,Colors:[I;11743532,16744448,14602026,12801229],FadeColors:[I;11743532,4312372,14602026,16744448]},{Type:1,Colors:[I;11743532,16744448,14602026,12801229],FadeColors:[I;11743532,4312372,14602026,16744448]},{Type:1,Colors:[I;11743532,16744448,14602026,12801229],FadeColors:[I;11743532,4312372,14602026,16744448]},{Type:1,Colors:[I;11743532,16744448,14602026,12801229],FadeColors:[I;11743532,4312372,14602026,16744448]},{Type:1,Colors:[I;11743532,16744448,14602026,12801229],FadeColors:[I;11743532,4312372,14602026,16744448]},{Type:1,Colors:[I;11743532,16744448,14602026,12801229],FadeColors:[I;11743532,4312372,14602026,16744448]}]}}}],HideFlags:32,Enchantments:[{}],display:{Lore:['[{"text":"","italic":false},{"text":"一次性高傷害火箭"}]'],Name:'[{"text":"","italic":false},{"text":"火箭轟炸","color":"gold"}]'},Damage:461,AttributeModifiers:[{Amount:0.5d,Slot:"mainhand",AttributeName:"minecraft:generic.movement_speed",Operation:1,UUID:[I;1690923154,1690923154,1690923154,1690923154],Name:"generic.movement_speed"}]}
+effect give @s levitation 1 43 true

@@ -1,0 +1,18 @@
+{
+    "replace": false,
+    "values": [
+        "minecraft:player_attack",
+        "minecraft:mob_attack",
+        "minecraft:mob_attack_no_aggro",
+        "minecraft:generic",
+        "minecraft:magic",
+        "minecraft:indirect_magic",
+        "minecraft:sting",
+        "minecraft:trident",
+        "minecraft:thrown",
+        "minecraft:arrow",
+        "minecraft:sonic_boom",
+        "minecraft:generic_kill",
+        "minecraft:wither"
+    ]
+}

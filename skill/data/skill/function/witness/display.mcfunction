@@ -1,0 +1,3 @@
+#見證者的狀態列 (以見證者身分)
+execute if entity @s[tag=wit_spec] run return run title @s actionbar [{"text":"【見證中】","color":"light_purple","bold":true},{"text":" 見證值 ","color":"gold","bold":true},{"score":{"name":"@s","objective":"wit_pts"},"color":"yellow","bold":true},{"text":"/15","color":"yellow"}]
+title @s actionbar [{"text":"見證值 ","color":"gold","bold":true},{"score":{"name":"@s","objective":"wit_pts"},"color":"yellow","bold":true},{"text":"/15","color":"yellow"},{"text":"   傷害的歷史 ","color":"red"},{"score":{"name":"@s","objective":"wit_dmgn"},"color":"red"},{"text":"   死亡的歷史 ","color":"gray"},{"score":{"name":"@s","objective":"wit_deathn"},"color":"gray"},{"text":"/2","color":"gray"}]

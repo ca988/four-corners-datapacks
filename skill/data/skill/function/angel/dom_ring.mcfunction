@@ -1,0 +1,25 @@
+#聖域邊界 (以天使身分, at @s)
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~4.00 ~0.2 ~0.00 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~3.86 ~0.2 ~1.04 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~3.46 ~0.2 ~2.00 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~2.83 ~0.2 ~2.83 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~2.00 ~0.2 ~3.46 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~1.04 ~0.2 ~3.86 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~0.00 ~0.2 ~4.00 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-1.04 ~0.2 ~3.86 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-2.00 ~0.2 ~3.46 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-2.83 ~0.2 ~2.83 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-3.46 ~0.2 ~2.00 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-3.86 ~0.2 ~1.04 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-4.00 ~0.2 ~0.00 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-3.86 ~0.2 ~-1.04 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-3.46 ~0.2 ~-2.00 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-2.83 ~0.2 ~-2.83 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-2.00 ~0.2 ~-3.46 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-1.04 ~0.2 ~-3.86 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~-0.00 ~0.2 ~-4.00 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~1.04 ~0.2 ~-3.86 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~2.00 ~0.2 ~-3.46 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~2.83 ~0.2 ~-2.83 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~3.46 ~0.2 ~-2.00 0 0 0 0 1 force @a
+particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.5} ~3.86 ~0.2 ~-1.04 0 0 0 0 1 force @a

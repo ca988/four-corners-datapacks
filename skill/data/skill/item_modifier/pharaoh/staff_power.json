@@ -1,0 +1,13 @@
+{
+    "function": "minecraft:set_attributes",
+    "replace": true,
+    "modifiers": [
+        {
+            "attribute": "minecraft:generic.knockback_resistance",
+            "id": "skill:pharaoh_staff",
+            "amount": 1.0,
+            "operation": "add_value",
+            "slot": "mainhand"
+        }
+    ]
+}

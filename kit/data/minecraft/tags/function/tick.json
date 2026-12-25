@@ -1,0 +1,17 @@
+{
+    "values": [
+        "skill:oldday/cd_pause",
+        "skill:silence/tick",
+        "kit:tick",
+        "kit:countdown/run",
+        "kit:props/run",
+        "kit:passive/run",
+        "kit:sky/day/night",
+        "kit:sky/weather/rain",
+        "kit:gg/run",
+        "kit:book/trigger",
+        "kit:teamscoreboard/run",
+        "map:elevator/tick",
+        "map:worldborder-time/wither/tick"
+    ]
+}

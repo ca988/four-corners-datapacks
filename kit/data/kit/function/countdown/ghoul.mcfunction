@@ -1,0 +1,13 @@
+title @a[scores={ghoul_cd1=1000},tag=!GG] actionbar {"text":"鑿穴剩餘時間:5s","color":"red"}
+title @a[scores={ghoul_cd1=980},tag=!GG] actionbar {"text":"鑿穴剩餘時間:4s","color":"red"}
+title @a[scores={ghoul_cd1=960},tag=!GG] actionbar {"text":"鑿穴剩餘時間:3s","color":"red"}
+title @a[scores={ghoul_cd1=940},tag=!GG] actionbar {"text":"鑿穴剩餘時間:2s","color":"red"}
+title @a[scores={ghoul_cd1=920},tag=!GG] actionbar {"text":"鑿穴剩餘時間:1s","color":"red"}
+title @a[scores={ghoul_cd1=900},tag=!GG] actionbar {"text":"鑿穴剩餘時間:0s","color":"red"}
+item replace entity @a[scores={hole=1}] armor.head with minecraft:netherite_helmet[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+item replace entity @a[scores={hole=1}] armor.legs with minecraft:leather_leggings[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+item replace entity @a[scores={hole=1}] armor.feet with minecraft:leather_boots[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+execute if entity @a[scores={hole=1},team=B] run item replace entity @a[scores={hole=1},team=B] armor.chest with minecraft:leather_chestplate[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},dyed_color={rgb:49151,show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+execute if entity @a[scores={hole=1},team=R] run item replace entity @a[scores={hole=1},team=R] armor.chest with minecraft:leather_chestplate[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},dyed_color={rgb:16711680,show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+execute if entity @a[scores={hole=1},team=Y] run item replace entity @a[scores={hole=1},team=Y] armor.chest with minecraft:leather_chestplate[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},dyed_color={rgb:16776960,show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
+execute if entity @a[scores={hole=1},team=G] run item replace entity @a[scores={hole=1},team=G] armor.chest with minecraft:leather_chestplate[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},dyed_color={rgb:65280,show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]

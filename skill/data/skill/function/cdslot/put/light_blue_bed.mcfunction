@@ -1,0 +1,3 @@
+#聖域阿 授我考驗: 把佔位物那一格換成技能書 (macro: slot)
+$item replace entity @s $(slot) with minecraft:knowledge_book[recipes=["minecraft:light_blue_bed"],custom_model_data=2102,enchantment_glint_override=true,custom_name='[{"text":"聖域阿 授我考驗","color":"gold"},{"text":"技能","color":"gray"}]',lore=['{"text":"CD:15s (領域結束後才開始冷卻)"}','{"text":"右鍵使用","color":"gray"}','{"text":"以自身為中心開啟半徑4格的領域10秒 (跟著天使移動)","color":"aqua"}','{"text":"範圍內的自己和隊友獲得回復I, 敵人每秒受到1點傷害","color":"aqua"}','{"text":"天使每受到4點傷害, 領域時間延長5秒","color":"aqua"}','{"text":"被動[聖心]: 領域內每有1個隊友, 每秒大招充能+0.5","color":"yellow"}'],custom_data={name:"聖域阿授我考驗技能"}]
+tag @s add cdslot_done

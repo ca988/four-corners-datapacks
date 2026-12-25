@@ -1,0 +1,1 @@
+give @s minecraft:knowledge_book[recipes=["minecraft:blue_bed"],custom_model_data=2109,enchantment_glint_override=true,custom_name='[{"text":"《聖光阿 為我長明》","color":"gold"},{"text":"技能","color":"gray"}]',lore=['{"text":"右鍵使用","color":"gray"}','{"text":"己方所有玩家獲得20秒加速II","color":"aqua"}','{"text":"隊友(不含自己)獲得30%大招充能","color":"aqua"}'],custom_data={name:"聖光阿為我長明大招"}]

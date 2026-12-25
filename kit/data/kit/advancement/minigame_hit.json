@@ -1,0 +1,16 @@
+{
+    "criteria": {
+        "hit": {
+            "trigger": "minecraft:player_hurt_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:player",
+                    "nbt": "{Tags:[\"mg_in\"]}"
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "kit:minigame/hit"
+    }
+}

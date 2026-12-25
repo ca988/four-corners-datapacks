@@ -1,0 +1,3 @@
+#鄭丁魚: 把佔位物那一格換成技能書 (macro: slot)
+$item replace entity @s $(slot) with minecraft:knowledge_book[recipes=["minecraft:yellow_banner"],custom_model_data=1201,enchantment_glint_override=true,custom_name='[{"text":"鄭丁魚","color":"gold"},{"text":"技能","color":"gray"}]',lore=['{"text":"CD:20s"}','{"text":"右鍵使用","color":"gray"}','{"text":"召喚1隻【鄭丁魚】分布於場上","color":"aqua"}','{"text":"存在90秒後自動消失","color":"aqua"}','{"text":"場上每多1隻獲得更多加成(累加)","color":"aqua"}','{"text":"1隻: 加速I","color":"aqua"}','{"text":"2隻: 力量I","color":"aqua"}','{"text":"3隻: 回復I","color":"aqua"}','{"text":"4隻: 沃斯權杖+10抗擊退","color":"aqua"}'],custom_data={name:"鄭丁魚技能"}]
+tag @s add cdslot_done

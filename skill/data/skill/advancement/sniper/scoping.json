@@ -1,0 +1,15 @@
+{
+    "criteria": {
+        "scope": {
+            "trigger": "minecraft:using_item",
+            "conditions": {
+                "item": {
+                    "items": "minecraft:spyglass"
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "skill:sniper/scoping"
+    }
+}
