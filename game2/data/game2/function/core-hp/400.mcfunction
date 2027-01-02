@@ -1,1 +1,0 @@
-tellraw @a {"text":"核心初始血量調至400","color":"gold","bold":true}

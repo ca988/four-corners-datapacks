@@ -15,9 +15,9 @@ execute if score #p rh matches 10 as @a[tag=26,scores={rh_combo=0..},tag=!GG,gam
 scoreboard players remove @a[scores={rh_to=1..}] rh_to 1
 scoreboard players set @a[scores={rh_to=0,rh_combo=1..}] rh_combo 0
 #技能
-execute as @a[tag=26,nbt={recipeBook:{recipes:["minecraft:orange_stained_glass"]}}] at @s run function skill:conductor/used1
-execute as @a[tag=26,nbt={recipeBook:{recipes:["minecraft:cyan_stained_glass"]}}] at @s run function skill:conductor/used2
-execute as @a[tag=26,nbt={recipeBook:{recipes:["minecraft:green_stained_glass"]}}] at @s run function skill:conductor/big_used
+execute as @a[scores={book_hot=1..},tag=26,nbt={recipeBook:{recipes:["minecraft:orange_stained_glass"]}}] at @s run function skill:conductor/used1
+execute as @a[scores={book_hot=1..},tag=26,nbt={recipeBook:{recipes:["minecraft:cyan_stained_glass"]}}] at @s run function skill:conductor/used2
+execute as @a[scores={book_hot=1..},tag=26,nbt={recipeBook:{recipes:["minecraft:green_stained_glass"]}}] at @s run function skill:conductor/big_used
 #滑音
 execute as @a[scores={rh_dt=1..}] at @s run function skill:conductor/dash_tick
 #落地前免摔傷 (滑行結束5 tick後才開始看有沒有落地)

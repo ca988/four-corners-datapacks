@@ -33,4 +33,4 @@ execute as @a[tag=15,scores={druid_death=1..}] run function skill:druid/on_death
 execute as @a[tag=15,tag=druid_jedi] at @s run function skill:druid/jedi_tick
 
 #大招
-execute as @a[nbt={recipeBook:{recipes:["minecraft:lime_carpet"]}}] at @s run function skill:druid/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:lime_carpet"]}}] at @s run function skill:druid/big_used

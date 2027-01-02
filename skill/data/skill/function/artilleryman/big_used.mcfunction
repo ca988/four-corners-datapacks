@@ -17,6 +17,8 @@ execute if entity @e[type=armor_stand,name="666",scores={map-8=1}] run tp @s -30
 execute if entity @e[type=armor_stand,name="666",scores={map-9=1},tag=mod1] run tp @s 0 110 -672
 execute if entity @e[type=armor_stand,name="666",scores={map-10=1},tag=mod1] run tp @s 299 88 -672
 execute if entity @e[type=armor_stand,name="666",scores={map-11=1},tag=mod1] run tp @s -300 100 -336
+#暗影巨魔的暗影世界期間: 改傳到暗影世界的上空
+function skill:cain/respawn_shift
 effect give @s[tag=big_laser] slow_falling 10 255 true
 give @s minecraft:knowledge_book[recipes=["minecraft:light_gray_candle"],custom_model_data=802,enchantment_glint_override=true,custom_name='[{"text":"糖炸","color":"gold"},{"text":"技能","color":"gray"}]',lore=['{"text":"CD:15s"}','{"text":"右鍵使用","color":"gray"}','{"text":"射出雷射造成傷害","color":"aqua"}'],custom_data={name:"糖炸技能"}]
 scoreboard players set @s big_used_laser 200

@@ -16,7 +16,7 @@ execute as @a[scores={ninja_shuriken_drop=1..}] at @s if entity @e[type=item,nbt
 give @a[scores={ninja_shuriken_cd=1}] minecraft:nether_star[enchantment_glint_override=true,custom_name='{"text":"手裏劍","color":"gold"}',lore=['{"text":"Q鍵使用"}','{"text":"朝目標發射劇毒","color":"aqua"}'],custom_data={tag:shot2,name:"手裏劍"}]
 scoreboard players reset @a[scores={ninja_shuriken_drop=1..}] ninja_shuriken_drop
 
-execute as @a[nbt={recipeBook:{recipes:["minecraft:dye_blue_wool"]}}] at @s run function skill:ninja/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:dye_blue_wool"]}}] at @s run function skill:ninja/big_used
 
 playsound item.flintandsteel.use block @a[scores={ninja_shuriken_cd=1}] ~ ~ ~ 100
 playsound minecraft:block.wooden_door.open block @a[scores={ninja_shuriken_cd=1}] ~ ~ ~ 100

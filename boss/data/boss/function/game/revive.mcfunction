@@ -5,6 +5,8 @@ tag @s remove GG
 gamemode adventure @s
 execute at @e[type=marker,tag=boss_center,limit=1] run spreadplayers ~ ~ 0 18 under 320 false @s
 execute at @s run tp @s ~ ~10 ~
+#暗影巨魔的暗影世界期間: 改成在暗影世界重生
+function skill:cain/respawn_shift
 function kit:lives/reset_state
 attribute @s minecraft:generic.max_health base set 40
 attribute @s[tag=18] minecraft:generic.max_health base set 20

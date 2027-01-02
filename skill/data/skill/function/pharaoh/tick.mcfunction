@@ -8,7 +8,7 @@ give @a[scores={pharaoh_cd1=1}] minecraft:knowledge_book[recipes=["minecraft:yel
 execute as @a[scores={pharaoh_use1=1..},nbt={recipeBook:{recipes:["minecraft:yellow_banner"]}}] at @s run function skill:pharaoh/used1
 scoreboard players reset @a[scores={pharaoh_use1=1..}] pharaoh_use1
 
-execute as @a[nbt={recipeBook:{recipes:["minecraft:dye_orange_wool"]}}] at @s run function skill:pharaoh/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:dye_orange_wool"]}}] at @s run function skill:pharaoh/big_used
 
 scoreboard players remove @a[scores={big_used_undying=1..}] big_used_undying 1
 execute as @a[scores={big_used_undying=1..}] at @s run item replace entity @s weapon.offhand with minecraft:totem_of_undying

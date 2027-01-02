@@ -14,7 +14,8 @@ tag @e[tag=shadow_out] remove shadow_out
 execute if data storage skill:cain fl run function skill:cain/mark_shadow with storage skill:cain fl
 tag @e[tag=in_shadow_world] add shadow_in
 schedule function skill:cain/fl_remove_sched 100t replace
-tag @s remove big_used_shadow_world
+tag @a remove big_used_shadow_world
+scoreboard players set #shadow cain_tmp 0
 execute as @e[type=armor_stand,name="666",scores={map-1=1}] run worldborder center 0 200
 execute as @e[type=armor_stand,name="666",scores={map-4=1}] run worldborder center 300 200
 execute as @e[type=armor_stand,name="666",scores={map-3=1}] run worldborder center 0 -336

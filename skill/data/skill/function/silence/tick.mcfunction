@@ -16,4 +16,7 @@ execute if entity @e[type=item,tag=!silence_hold,nbt={Item:{id:"minecraft:barrie
 #被律者大招掛上使技之律的人用了技能書 (律者自己的在各技能裡處理)
 execute as @a[scores={silence_use=1..},tag=lz_has,tag=!25] unless score @s silence_t matches 1.. run function skill:lawman/skill_used
 
+#效能: 剛用過技能書的人(book_hot>0)才需要讀配方NBT (讀玩家NBT很慢, 各職業的tick都先用這個分數篩選)
+scoreboard players remove @a[scores={book_hot=1..}] book_hot 1
+scoreboard players set @a[scores={silence_use=1..}] book_hot 5
 scoreboard players reset @a[scores={silence_use=1..}] silence_use

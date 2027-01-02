@@ -13,7 +13,7 @@ give @a[scores={sorcerer_cd3=1}] minecraft:knowledge_book[recipes=["minecraft:li
 execute as @a[scores={sorcerer_use3=1..},nbt={recipeBook:{recipes:["minecraft:light_blue_banner"]}}] at @s run function skill:sorcerer/used3
 scoreboard players reset @a[scores={sorcerer_use3=1..}] sorcerer_use3
 
-execute as @a[nbt={recipeBook:{recipes:["minecraft:dye_yellow_wool"]}}] at @s run function skill:sorcerer/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:dye_yellow_wool"]}}] at @s run function skill:sorcerer/big_used
 #大招的樹30秒後消失
 scoreboard players remove @e[type=armor_stand,tag=big_tree_c_c,scores={big_tree_t=1..}] big_tree_t 1
 execute as @e[type=armor_stand,tag=big_tree_c_c,scores={big_tree_t=..0}] at @s run function skill:sorcerer/big_tree_remove

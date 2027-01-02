@@ -1,4 +1,3 @@
-execute if entity @e[type=minecraft:armor_stand,name="666",tag=mod2] run item replace entity @a hotbar.7 with golden_pickaxe[unbreakable={show_in_tooltip:false},can_break={predicates:[{blocks:["minecraft:lodestone"]}],show_in_tooltip:false},custom_name='[{"text":"","italic":false},{"text":"採集鎬","color":"gold"}]',attribute_modifiers={modifiers:[{type:"minecraft:generic.attack_damage",id:"skill:any_attack_damage",amount:-1d,operation:"add_multiplied_base",slot:"any"}],show_in_tooltip:false},enchantments={levels:{"minecraft:efficiency":1},show_in_tooltip:false},hide_additional_tooltip={},custom_data={name:"採集鎬"}] 1
 setblock -194 1 0 redstone_block
 item replace entity @a hotbar.8 with minecraft:apple 50
 gamemode adventure @a
@@ -160,6 +159,7 @@ scoreboard players set @a[tag=15] druid_totem 0
 scoreboard players set @a[tag=15] druid_death 0
 scoreboard players set @a[tag=15] druid_backs 0
 scoreboard players reset @a druid_time
+scoreboard players reset @a druid_refund
 scoreboard players reset @a druid_dmg
 item replace entity @a[tag=15] armor.head with minecraft:leather_helmet[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]
 item replace entity @a[tag=15] armor.legs with minecraft:chainmail_leggings[enchantments={levels:{"minecraft:binding_curse":1},show_in_tooltip:false},unbreakable={show_in_tooltip:false},hide_additional_tooltip={}]

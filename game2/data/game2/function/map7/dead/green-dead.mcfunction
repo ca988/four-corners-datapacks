@@ -1,1 +1,0 @@
-setblock -283 65 183 air

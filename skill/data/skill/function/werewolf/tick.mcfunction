@@ -15,5 +15,5 @@ give @a[scores={werewolf_cd2=1}] minecraft:knowledge_book[recipes=["minecraft:br
 execute as @a[scores={werewolf_use2=1..},nbt={recipeBook:{recipes:["minecraft:brown_candle"]}}] at @s run function skill:werewolf/used2
 scoreboard players reset @a[scores={werewolf_use2=1..}] werewolf_use2
 
-execute as @a[nbt={recipeBook:{recipes:["minecraft:dye_green_wool"]}}] at @s run function skill:werewolf/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:dye_green_wool"]}}] at @s run function skill:werewolf/big_used
 

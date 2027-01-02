@@ -8,7 +8,7 @@ give @a[scores={medium_cd1=1}] minecraft:knowledge_book[recipes=["minecraft:cyan
 execute as @a[scores={medium_use1=1..},nbt={recipeBook:{recipes:["minecraft:cyan_candle"]}}] at @s run function skill:medium/used1
 scoreboard players reset @a[scores={medium_use1=1..}] medium_use1
 
-execute as @a[nbt={recipeBook:{recipes:["minecraft:dye_red_wool"]}}] at @s run function skill:medium/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:dye_red_wool"]}}] at @s run function skill:medium/big_used
 
 #鎖喉: 獨立計時2秒 (原本是看冷卻>=180, 冷卻被疊加時會鎖更久, 冷卻剛好跳過179時甚至不會結束)
 scoreboard players remove @a[scores={medium_lock_t=1..}] medium_lock_t 1

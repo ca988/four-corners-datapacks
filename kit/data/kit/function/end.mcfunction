@@ -64,6 +64,8 @@ function skill:cain/fl_remove_sched
 tag @e remove shadow_out
 tag @e remove shadow_in
 tag @e remove in_shadow_world
+tag @a remove big_used_shadow_world
+scoreboard players set #shadow cain_tmp 0
 
 clear @a
 function skill:charge/end
@@ -96,7 +98,6 @@ scoreboard players reset @a owl_cd2
 scoreboard players reset @a sorcerer_cd3
 scoreboard players reset @a magician-time
 scoreboard players reset @e timerscore
-scoreboard players reset @e sunflower
 scoreboard players reset @a forge
 scoreboard players reset @a throw_alcohol
 scoreboard players reset @a alcohol
@@ -137,6 +138,5 @@ tag @a remove shadowsave
 tag @a remove potato_eyes
 tag @a remove big_used_kill
 tag @a remove big_used_kill_er
-tag @e[type=armor_stand,name="666"] remove flower
 execute as @a at @s run damage @s 1
 scoreboard players reset @e[type=armor_stand,name="666"] sneaking

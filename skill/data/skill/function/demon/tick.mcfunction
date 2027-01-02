@@ -24,7 +24,7 @@ scoreboard players reset @a[scores={demon_use3=1..}] demon_use3
 execute as @a[tag=16] run function skill:demon/passive
 
 #大招
-execute as @a[nbt={recipeBook:{recipes:["minecraft:purple_carpet"]}}] at @s run function skill:demon/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:purple_carpet"]}}] at @s run function skill:demon/big_used
 execute as @a[tag=demon_slam,tag=GG] run function skill:demon/slam_end
 execute as @a[tag=demon_slam] at @s run function skill:demon/slam_tick
 

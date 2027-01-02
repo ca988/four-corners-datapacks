@@ -2,17 +2,17 @@
 #1技能 舊日的幻影
 scoreboard players remove @a[scores={od_cd1=1..}] od_cd1 1
 execute as @a[scores={od_cd1=1},tag=23] run function skill:oldday/book1
-execute as @a[tag=23,nbt={recipeBook:{recipes:["minecraft:orange_bed"]}}] at @s run function skill:oldday/used1
+execute as @a[scores={book_hot=1..},tag=23,nbt={recipeBook:{recipes:["minecraft:orange_bed"]}}] at @s run function skill:oldday/used1
 #2技能 時光注視
 scoreboard players remove @a[scores={od_cd2=1..}] od_cd2 1
 execute as @a[scores={od_cd2=1},tag=23] run function skill:oldday/book2
-execute as @a[tag=23,nbt={recipeBook:{recipes:["minecraft:lime_bed"]}}] at @s run function skill:oldday/used2
+execute as @a[scores={book_hot=1..},tag=23,nbt={recipeBook:{recipes:["minecraft:lime_bed"]}}] at @s run function skill:oldday/used2
 #3技能 朔本逐源
 scoreboard players remove @a[scores={od_cd3=1..}] od_cd3 1
 execute as @a[scores={od_cd3=1},tag=23] run function skill:oldday/book3
-execute as @a[tag=23,nbt={recipeBook:{recipes:["minecraft:brown_bed"]}}] at @s run function skill:oldday/used3
+execute as @a[scores={book_hot=1..},tag=23,nbt={recipeBook:{recipes:["minecraft:brown_bed"]}}] at @s run function skill:oldday/used3
 #大招 時光停滯
-execute as @a[tag=23,nbt={recipeBook:{recipes:["minecraft:pink_bed"]}}] at @s run function skill:oldday/big_used
+execute as @a[scores={book_hot=1..},tag=23,nbt={recipeBook:{recipes:["minecraft:pink_bed"]}}] at @s run function skill:oldday/big_used
 execute if score #stop od matches 1.. run function skill:oldday/stop_tick
 #時停中被打斷使用的物品: 放回
 execute if entity @e[type=armor_stand,tag=od_hold,limit=1] run function skill:oldday/hold_tick

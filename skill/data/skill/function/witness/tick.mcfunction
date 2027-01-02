@@ -2,15 +2,15 @@
 #1技能 我來見證
 scoreboard players remove @a[scores={wit_cd1=1..}] wit_cd1 1
 execute as @a[scores={wit_cd1=1},tag=20] run function skill:witness/book1
-execute as @a[tag=20,nbt={recipeBook:{recipes:["minecraft:white_bed"]}}] at @s run function skill:witness/used1
+execute as @a[scores={book_hot=1..},tag=20,nbt={recipeBook:{recipes:["minecraft:white_bed"]}}] at @s run function skill:witness/used1
 #2技能 惡意目光
 scoreboard players remove @a[scores={wit_cd2=1..}] wit_cd2 1
 execute as @a[scores={wit_cd2=1},tag=20] run function skill:witness/book2
-execute as @a[tag=20,nbt={recipeBook:{recipes:["minecraft:black_bed"]}}] at @s run function skill:witness/used2
+execute as @a[scores={book_hot=1..},tag=20,nbt={recipeBook:{recipes:["minecraft:black_bed"]}}] at @s run function skill:witness/used2
 #技能書[傷害的歷史]
-execute as @a[tag=20,nbt={recipeBook:{recipes:["minecraft:red_bed"]}}] at @s run function skill:witness/used_dmg
+execute as @a[scores={book_hot=1..},tag=20,nbt={recipeBook:{recipes:["minecraft:red_bed"]}}] at @s run function skill:witness/used_dmg
 #大招 歷史的道路
-execute as @a[tag=20,nbt={recipeBook:{recipes:["minecraft:yellow_bed"]}}] at @s run function skill:witness/big_used
+execute as @a[scores={book_hot=1..},tag=20,nbt={recipeBook:{recipes:["minecraft:yellow_bed"]}}] at @s run function skill:witness/big_used
 
 #旁觀者模式中 (我來見證)
 execute as @a[tag=wit_spec] run function skill:witness/spec_tick

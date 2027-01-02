@@ -2,12 +2,12 @@
 #守序 冷卻 (選完戒律才開始)
 scoreboard players remove @a[scores={lz_cd1=1..}] lz_cd1 1
 execute as @a[scores={lz_cd1=1},tag=25] run function skill:lawman/book1
-execute as @a[tag=25,nbt={recipeBook:{recipes:["minecraft:purple_stained_glass"]}}] at @s run function skill:lawman/used1
+execute as @a[scores={book_hot=1..},tag=25,nbt={recipeBook:{recipes:["minecraft:purple_stained_glass"]}}] at @s run function skill:lawman/used1
 #懲戒 / 離席 (戒律結束的獎勵, 沒有冷卻)
-execute as @a[tag=25,nbt={recipeBook:{recipes:["minecraft:magenta_stained_glass"]}}] at @s run function skill:lawman/used2
-execute as @a[tag=25,nbt={recipeBook:{recipes:["minecraft:pink_stained_glass"]}}] at @s run function skill:lawman/used3
+execute as @a[scores={book_hot=1..},tag=25,nbt={recipeBook:{recipes:["minecraft:magenta_stained_glass"]}}] at @s run function skill:lawman/used2
+execute as @a[scores={book_hot=1..},tag=25,nbt={recipeBook:{recipes:["minecraft:pink_stained_glass"]}}] at @s run function skill:lawman/used3
 #大招 (暫用德魯伊的大招)
-execute as @a[tag=25,nbt={recipeBook:{recipes:["minecraft:light_gray_bed"]}}] at @s run function skill:lawman/big_used
+execute as @a[scores={book_hot=1..},tag=25,nbt={recipeBook:{recipes:["minecraft:light_gray_bed"]}}] at @s run function skill:lawman/big_used
 #指令書: 點選戒律
 execute as @a[tag=25,scores={lz_pick=1..4}] at @s run function skill:lawman/pick
 #大招後無視戒律的倒數

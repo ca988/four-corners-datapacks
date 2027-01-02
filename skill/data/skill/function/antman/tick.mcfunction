@@ -18,7 +18,7 @@ execute as @a[scores={ant_use3=1..},nbt={recipeBook:{recipes:["minecraft:light_g
 scoreboard players reset @a[scores={ant_use3=1..}] ant_use3
 
 #大招 (縮小: 寄生射線 / 放大: 壯士衝鋒)
-execute as @a[nbt={recipeBook:{recipes:["minecraft:green_carpet"]}}] at @s run function skill:antman/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:green_carpet"]}}] at @s run function skill:antman/big_used
 
 #縮小狀態: 加速I
 effect give @a[tag=ant_small,tag=!ant_para] minecraft:speed 1 0 true

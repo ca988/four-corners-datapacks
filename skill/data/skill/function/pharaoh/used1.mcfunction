@@ -18,6 +18,4 @@ scoreboard players set @e[tag=fish_new] pharaoh_fish_t 1800
 #execute if entity @e[type=armor_stand,name="666",tag=mod1,scores={map-4=1}] run spreadplayers 300 200 5 20 under 90 false @e[tag=fish_new]
 #execute if entity @e[type=armor_stand,name="666",tag=mod1,scores={map-5=1}] run spreadplayers 300 550 20 20 under 90 false @e[tag=fish_new]
 #execute if entity @e[type=armor_stand,name="666",tag=mod1,scores={map-6=1}] run spreadplayers 300 -336 10 20 under 90 false @e[tag=fish_new]
-#execute if entity @e[type=armor_stand,name="666",tag=mod2,scores={map-7=1}] run spreadplayers -300 200 5 20 under 90 false @e[tag=fish_new]
-#execute if entity @e[type=armor_stand,name="666",tag=mod2,scores={map-8=1}] run spreadplayers -300 550 20 20 under 90 false @e[tag=fish_new]
 tag @e[tag=fish_new] remove fish_new

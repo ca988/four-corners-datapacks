@@ -7,7 +7,7 @@ scoreboard players reset @a[scores={magician_use1=1..}] magician_use1
 #give @a[scores={magician_cd2=1}] minecraft:knowledge_book{Recipes:["minecraft:blue_banner"],Enchantments:[{}],display:{Name:'[{"text":"爆魚","color":"gold"},{"text":"技能","color":"gray"}]',Lore:['{"text":"CD:60s"}','{"text":"右鍵使用","color":"gray"}','{"text":"與場上隨機玩家互換位置","color":"aqua"}']}}
 #execute as @a[scores={magician_use2=1..},nbt={recipeBook:{recipes:["minecraft:blue_banner"]}}] at @s run function skill:magician/used2
 #scoreboard players reset @a[scores={magician_use2=1..}] magician_use2
-execute as @a[nbt={recipeBook:{recipes:["minecraft:dye_cyan_wool"]}}] at @s run function skill:magician/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:dye_cyan_wool"]}}] at @s run function skill:magician/big_used
 
 scoreboard players remove @a[scores={magician_cd2=1..}] magician_cd2 1
 execute as @a[scores={magician_cd2=0..}] at @s if entity @e[type=item,nbt={Item:{id:"minecraft:pufferfish",components:{"minecraft:custom_data":{name:"爆魚"}}}},distance=..5] run function skill:magician/boon_get

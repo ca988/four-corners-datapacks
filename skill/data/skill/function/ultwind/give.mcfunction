@@ -15,3 +15,5 @@ execute if score @s ult_wind_id matches 13 run recipe give @s minecraft:dye_cyan
 execute if score @s ult_wind_id matches 14 run recipe give @s minecraft:lime_carpet
 execute if score @s ult_wind_id matches 15 run recipe give @s minecraft:purple_carpet
 execute if score @s ult_wind_id matches 16 run recipe give @s minecraft:blue_carpet
+#前搖結束才給配方 → 讓各職業的tick去讀配方 (見silence/tick)
+scoreboard players set @s book_hot 5

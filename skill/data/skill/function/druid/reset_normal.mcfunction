@@ -1,4 +1,6 @@
 #重生時回到普通模式 (同druid:back, 但不回血、不廣播、不算進「回到普通模式的次數」)
+#(死亡後馬上重生, on_death還沒跑到的情況)
+execute if entity @s[tag=druid_jedi,scores={druid_time=60..}] run function skill:druid/refund_calc
 tag @s remove druid_jedi
 scoreboard players reset @s druid_time
 scoreboard players reset @s druid_dmg
@@ -20,3 +22,8 @@ give @s bow[unbreakable={show_in_tooltip:false},enchantment_glint_override=true,
 function skill:druid/book1
 function skill:druid/book2
 item replace entity @s weapon.offhand with minecraft:totem_of_undying[enchantment_glint_override=true,custom_name='{"text":"荒野之心","color":"gray"}',lore=['{"text":"耗盡時進入絕地模式"}'],hide_additional_tooltip={},custom_data={name:"荒野之心"}]
+
+#返還死亡時剩餘時間換算的劇毒箭矢
+execute if score @s druid_refund matches 1.. run scoreboard players operation @s druid_arrows = @s druid_refund
+execute if score @s druid_refund matches 1.. run function skill:druid/back_arrows
+scoreboard players reset @s druid_refund

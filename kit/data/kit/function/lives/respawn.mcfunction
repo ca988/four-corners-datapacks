@@ -11,6 +11,9 @@ execute if entity @e[type=armor_stand,name="666",scores={map-9=1},tag=mod1] run 
 execute if entity @e[type=armor_stand,name="666",scores={map-10=1},tag=mod1] run tp @s 299 88 -672
 execute if entity @e[type=armor_stand,name="666",scores={map-11=1},tag=mod1] run tp @s -300 100 -336
 
+#暗影巨魔的暗影世界期間: 改成在暗影世界重生
+function skill:cain/respawn_shift
+
 #技能恢復預設狀態 (大招充能保留)
 function kit:lives/reset_state
 

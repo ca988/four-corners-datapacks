@@ -26,3 +26,5 @@ execute as @e[type=armor_stand,name="666",scores={sneaking=1}] at @s run functio
 execute if entity @a[x=-16,y=60,z=-16,dx=32,dy=8,dz=32] run function kit:lobby
 #大廳小遊戲
 execute if score #running mg matches 1 run function kit:minigame/tick
+#舊存檔停在已移除的保衛戰模式 → 改回經典模式
+execute as @e[type=armor_stand,name="666",tag=mod2] run function kit:mode/migrate

@@ -19,7 +19,7 @@ execute as @a[scores={meteor_float_t=1..}] at @s run function skill:meteor/float
 execute as @a[tag=meteor_landing] if entity @s[nbt={OnGround:1b}] run function skill:meteor/land
 
 #大招 引力奇點
-execute as @a[nbt={recipeBook:{recipes:["minecraft:blue_carpet"]}}] at @s run function skill:meteor/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:blue_carpet"]}}] at @s run function skill:meteor/big_used
 execute as @e[type=marker,tag=meteor_hole] at @s run function skill:meteor/hole_tick
 #離開黑洞範圍(或黑洞消失)的人: 重力恢復
 execute as @a[tag=hole_float,tag=!hole_in,tag=!hole_carried] run function skill:meteor/float_off

@@ -11,4 +11,3 @@ scoreboard players reset @e[type=armor_stand,name="666",tag=mod1] map-9
 scoreboard players reset @e[type=armor_stand,name="666",tag=mod1] map-10
 scoreboard players reset @e[type=armor_stand,name="666",tag=mod1] map-11
 scoreboard players add @e[type=armor_stand,name="666",tag=mod1] map-9 1
-execute if entity @e[type=armor_stand,name="666",tag=mod2] run tellraw @a [{"text":"此地圖只支援經典模式","color":"gray"}]

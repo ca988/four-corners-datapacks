@@ -12,7 +12,7 @@ execute as @a[scores={cav_use2=1..},nbt={recipeBook:{recipes:["minecraft:black_b
 scoreboard players reset @a[scores={cav_use2=1..}] cav_use2
 
 #大招 疾行如風
-execute as @a[nbt={recipeBook:{recipes:["minecraft:brown_banner"]}}] at @s run function skill:cavalry/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:brown_banner"]}}] at @s run function skill:cavalry/big_used
 
 #被動 戰馬同心 (遊戲中才有: 開局時才會分配id)
 execute as @a[tag=18,tag=!GG,gamemode=!spectator,scores={id=-2147483648..}] at @s run function skill:cavalry/passive

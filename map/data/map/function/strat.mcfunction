@@ -8,9 +8,7 @@ execute as @e[type=armor_stand,name="666",scores={map-3=1},tag=mod1] at @s run f
 execute as @e[type=armor_stand,name="666",scores={map-4=1},tag=mod1] at @s run function map:map-tp/map4
 execute as @e[type=armor_stand,name="666",scores={map-5=1},tag=mod1] at @s run function map:map-tp/map5
 execute as @e[type=armor_stand,name="666",scores={map-6=1},tag=mod1] at @s run function map:map-tp/map6
-execute as @e[type=armor_stand,name="666",scores={map-7=1},tag=mod2] at @s run function map:map-tp/map7
 execute as @e[type=armor_stand,name="666",scores={map-8=1}] at @s run function map:map-tp/map8
 execute as @e[type=armor_stand,name="666",scores={map-9=1},tag=mod1] at @s run function map:map-tp/map9
 execute as @e[type=armor_stand,name="666",scores={map-10=1},tag=mod1] at @s run function map:map-tp/map10
 execute as @e[type=armor_stand,name="666",scores={map-11=1},tag=mod1] at @s run function map:map-tp/map11
-function game2:start

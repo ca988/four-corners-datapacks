@@ -16,7 +16,7 @@ execute as @a[tag=bleed,tag=big_used_gost] at @s run effect give @a[distance=..3
 tag @a[tag=bleed] remove bleed
 scoreboard players set @a[scores={bleed=61..}] bleed 0
 
-execute as @a[nbt={recipeBook:{recipes:["minecraft:dye_lime_wool"]}}] at @s run function skill:yeti/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:dye_lime_wool"]}}] at @s run function skill:yeti/big_used
 
 scoreboard players remove @a[scores={big_used_gost=1..}] big_used_gost 1
 execute as @a[scores={big_used_gost=..2}] run gamemode adventure @s

@@ -11,7 +11,7 @@ scoreboard players reset @a[scores={half-murloc_use2=1..}] half-murloc_use2
 execute as @a[scores={half-murloc_cd2=700..800},tag=!GG] at @s positioned ~ ~1 ~ run function skill:half-murloc/particle
 
 
-execute as @a[nbt={recipeBook:{recipes:["minecraft:dye_brown_wool"]}}] at @s run function skill:half-murloc/big_used
+execute as @a[scores={book_hot=1..},nbt={recipeBook:{recipes:["minecraft:dye_brown_wool"]}}] at @s run function skill:half-murloc/big_used
 
 #騎車車的礦車
 execute as @e[type=minecart,tag=car_cart] at @s run function skill:half-murloc/car_move

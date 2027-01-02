@@ -217,6 +217,7 @@ scoreboard players reset @a demon_use3
 scoreboard players reset @a demon_taken
 scoreboard players reset @a demon_absorbed
 scoreboard players reset @a druid_time
+scoreboard players reset @a druid_refund
 scoreboard players reset @a druid_dmg
 scoreboard players reset @a druid_death
 scoreboard players reset @a druid_backs

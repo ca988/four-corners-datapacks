@@ -28,3 +28,9 @@ scoreboard objectives add lz_nc dummy
 #獸王號角: 右鍵吹奏次數 / 豬人的主人id (大招豬人不能用id, 不然傷害會幫大招充能)
 scoreboard objectives add horn_use minecraft.used:minecraft.goat_horn
 scoreboard objectives add pig_owner dummy
+#德魯伊: 絕地模式中死亡, 重生後要返還的劇毒箭矢數
+scoreboard objectives add druid_refund dummy
+#暗影巨魔: 暫存 / #shadow=現在在暗影世界
+scoreboard objectives add cain_tmp dummy
+#效能: 剛用過技能書, 接下來幾tick要檢查配方 (見silence/tick)
+scoreboard objectives add book_hot dummy
